@@ -10,7 +10,9 @@
 |---|---|
 | 1 分钟 | 本页核心发现和实际实验图 |
 | 3–5 分钟 | **[研究成果概览](docs/RESEARCH_OVERVIEW.md)** |
+| 详细科研报告 | [C2 科研成果整理（含真实图表与复现核验）](learning-notes/C2_research_summary_notebook_reviewed.ipynb) |
 | 深入核查 | [A3 均值校正代码](notebooks/A3_mean_batch_correction.ipynb) · [B2 AE 实验代码](notebooks/B2_autoencoder_comparison.ipynb) · [数据与复现](docs/DATA_AND_REPRODUCIBILITY.md) |
+| 完整学习过程 | **[全部学习笔记与优化 Notebook](learning-notes/README.md)**（基础编程、A1–C2） |
 
 ## 核心发现｜普通 AE 在本次实验中未优于简单均值校正
 
@@ -41,6 +43,14 @@
 
 > 本项目是受 DeepAdapter 启发的基础方法对照与科研学习实践，不是完整论文复现，也不声称原创算法。距离是代理指标；尚未验证未知批次或供体泛化。
 
+## 完整学习过程
+
+[学习档案总目录](learning-notes/README.md) 按基础编程、数据分析、模型实验、论文方法和科研总结组织。老师可从核心实验进入完整记录，也可按阶段查看实际代码、历史输出、练习作答和批注。
+
+- **[A1 论文导入](learning-notes/A1_deepadapter_paper_intro_notebook_annotated.ipynb)** · [A2 PCA 与评价指标](learning-notes/A2_pca_and_metrics_notebook_annotated.ipynb)
+- **[A3 Quartet 完整学习记录](learning-notes/A3_quartet_batch_correction_notebook.ipynb)** · [B1 PyTorch 基础](learning-notes/B1_pytorch_fundamentals.md) · **[B2 AE 对照优化笔记](learning-notes/B2_autoencoder_comparison_notebook_annotated.ipynb)**
+- **[C1 DeepAdapter 方法笔记](learning-notes/C1_deepadapter_methods_notebook_annotated.ipynb)** · **[C2 科研成果总结](learning-notes/C2_research_summary_notebook_reviewed.ipynb)**
+
 ## 研究证据
 
 - [A3 历史结果 CSV](results/A3_mean_batch_correction.csv) · [B2 历史结果 CSV](results/B2_autoencoder_comparison.csv)
@@ -49,4 +59,4 @@
 - [科研反思与贡献说明](docs/CONTRIBUTION_AND_REFLECTION.md)
 - [DeepAdapter 原论文](https://www.nature.com/articles/s41551-025-01466-w) · [官方代码](https://github.com/mjDelta/DeepAdapter)
 
-本展示仓库的 Notebook 为原始实验核心代码提取版；选中代码及历史输出保持原样，未将新增整理内容视为本人独立实验。
+本展示仓库的 `notebooks/` 为原始实验核心代码提取版；`learning-notes/` 保存完整学习笔记及优化版。原有实验代码和历史输出保持原样，未将 AI 整理及辅助工作视为本人独立实验。
