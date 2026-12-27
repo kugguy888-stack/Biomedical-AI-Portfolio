@@ -9,7 +9,7 @@
 | 阅读时间 | 推荐材料 |
 |---|---|
 | 1 分钟 | 本页核心发现和实际实验图 |
-| 3–5 分钟 | **[研究成果概览](docs/RESEARCH_OVERVIEW.md)** |
+| 3–5 分钟 | **[A3 & B2 实验结果分析（原图与分析结论）](notebooks/A3_B2_results_analysis.ipynb)** · [研究成果概览](docs/RESEARCH_OVERVIEW.md) |
 | 详细科研报告 | [C2 科研成果整理（含真实图表与复现核验）](learning-notes/C2_research_summary_notebook_reviewed.ipynb) |
 | 深入核查 | [A3 均值校正代码](notebooks/A3_mean_batch_correction.ipynb) · [B2 AE 实验代码](notebooks/B2_autoencoder_comparison.ipynb) · [数据与复现](docs/DATA_AND_REPRODUCIBILITY.md) |
 | 完整学习过程 | **[全部学习笔记与优化 Notebook](learning-notes/README.md)**（基础编程、A1–C2） |
@@ -53,6 +53,7 @@
 
 ## 研究证据
 
+- **[A3 & B2 实验结果分析 Notebook](notebooks/A3_B2_results_analysis.ipynb)**：原图内嵌、两项实验的分析原文、预测复盘及科研反思
 - [A3 历史结果 CSV](results/A3_mean_batch_correction.csv) · [B2 历史结果 CSV](results/B2_autoencoder_comparison.csv)
 - [实验图表与来源](figures/README.md)
 - [数据与可复现性说明](docs/DATA_AND_REPRODUCIBILITY.md)

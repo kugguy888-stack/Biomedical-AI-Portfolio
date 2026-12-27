@@ -2,7 +2,7 @@
 
 从 Python 科研编程基础到真实 Quartet 转录组实验、Autoencoder 对照和 DeepAdapter 方法研读。以下为学习过程中的 Notebook、实际运行输出、个人作答与整理批注。**不是新增实验、也不是完整 DeepAdapter 复现。**
 
-若只想了解科研结果，建议先读 [项目主页](../README.md) 或 [C2 科研成果总结](C2_research_summary_notebook_reviewed.ipynb)。
+若只想了解科研结果，建议先读 **[A3 & B2 实验结果分析（含原图、分析原文及对比结论）](../notebooks/A3_B2_results_analysis.ipynb)**、[项目主页](../README.md) 或 [C2 科研成果总结](C2_research_summary_notebook_reviewed.ipynb)。
 
 ## 1. 科研编程与数据分析基础
 
