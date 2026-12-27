@@ -1,0 +1,4 @@
+Method,Technical Distance,Biological Distance,Technical Reduction (%),Biological Retention (%)
+Original,36.69,31.77,0.00,100.00
+Mean Correction,16.18,31.77,55.90,100.00
+AutoEncoder,29.88,28.17,18.56,88.66

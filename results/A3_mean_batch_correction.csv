@@ -1,0 +1,3 @@
+metric,pair_count,before,after,relative_change_percent,change_definition
+same_donor_different_batch_mean_euclidean,7560,39.949859156674336,14.319389075024068,64.15659685090088,reduction_percent
+same_batch_different_donor_mean_euclidean,1134,33.97433857768075,33.97433857768075,100.0,retention_percent
